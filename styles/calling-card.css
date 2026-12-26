@@ -160,6 +160,10 @@ h1 {
 	letter-spacing: -0.5px;
 }
 
+.hero-highlight {
+	color: var(--color-gold);
+}
+
 .calling-lead {
 	margin: 0 0 28px;
 	max-width: 520px;
